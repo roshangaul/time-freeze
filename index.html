@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Freeze Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-chip" id="scoreDisplay">Score: 0</div>
+    <div class="hud-chip" id="highScoreDisplay">High Score: 0</div>
+    <div class="hud-energy">
+      <div class="hud-energy-top">
+        <span>Energy</span>
+        <span id="energyDisplay">100.00</span>
+      </div>
+      <div class="energy-bar">
+        <div id="energyFill" class="energy-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="deathFlash" class="death-flash hidden"></div>
+
+  <div id="ui">
+    <div id="mainMenu" class="panel screen-panel">
+      <p class="eyebrow">Arcade Survival</p>
+      <h1 class="menu-title">Time Fracture</h1>
+      <p class="panel-copy">Dodge incoming shards and stay alive as the arena speeds up around you.</p>
+      <div class="panel-actions">
+        <span class="keycap">SPACE</span>
+        <p>Start Game / Slow Time</p>
+      </div>
+      <div class="panel-actions">
+        <span class="keycap">WASD</span>
+        <p>Move</p>
+      </div>
+      <div class="panel-actions">
+        <span class="keycap">ESC</span>
+        <p>Pause</p>
+      </div>
+    </div>
+
+    <div id="pauseMenu" class="panel screen-panel hidden">
+      <p class="eyebrow">System Hold</p>
+      <h2>Paused</h2>
+      <p class="panel-copy">Take a breath, tune the volume, then jump back in.</p>
+      <label class="volume-group" for="pauseVolumeSlider">
+        <span>Volume</span>
+        <input id="pauseVolumeSlider" type="range" min="0" max="1" step="0.01" value="0.5">
+      </label>
+      <div class="panel-row">
+        <div id="pauseVolText" class="pill">50%</div>
+        <button id="muteBtn" type="button">Mute</button>
+      </div>
+      <p class="hint">Press ESC to resume</p>
+    </div>
+
+    <div id="gameOverMenu" class="panel screen-panel hidden">
+      <p class="eyebrow danger">Run Lost</p>
+      <h2>Game Over</h2>
+      <p id="finalScore">Score: 0</p>
+      <p id="finalHighScore">High: 0</p>
+      <p class="hint">Press SPACE to restart</p>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
