@@ -1,30 +1,35 @@
 # Time Fracture
 
-A browser-based arcade survival game built with plain HTML, CSS, and JavaScript.
+Time Fracture is a fast-paced browser survival game where you dodge incoming enemy shards in a fractured space arena and bend time to stay alive.
 
-## Files
+## Gameplay
 
-- `index.html`
-- `style.css`
-- `script.js`
+- Move with `W`, `A`, `S`, `D`
+- Hold `Space` to slow time
+- Press `Escape` to pause
+- Survive as long as possible and beat your high score
 
-## Run Locally
+## Features
 
-Open `index.html` in a browser, or serve the folder with any static server.
+- Time-slow mechanic with energy management
+- Increasing difficulty over time
+- Multiple enemy variants
+- Near-miss rewards
+- Glass-style sci-fi UI
+- Local high score saving
 
-## Deploy To GitHub Pages
+## Tech
 
-1. Create a new GitHub repository.
-2. Upload `index.html`, `style.css`, `script.js`, `README.md`, and `.nojekyll`.
-3. Open the repository on GitHub.
-4. Go to `Settings` -> `Pages`.
-5. Under `Build and deployment`, choose:
-   - `Source`: `Deploy from a branch`
-   - `Branch`: `main`
-   - `Folder`: `/ (root)`
-6. Click `Save`.
-7. Wait a minute for GitHub Pages to publish your site.
+Built with:
 
-Your game will be live at:
+- `HTML`
+- `CSS`
+- `JavaScript`
 
-`https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME/`
+## Play Online
+
+[Play Time Fracture](https://roshangaul.github.io/time-freeze/)
+
+## Local Run
+
+Clone or download the repository and open `index.html` in a browser.
